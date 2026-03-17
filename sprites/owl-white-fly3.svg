@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 18" width="24" height="18" shape-rendering="crispEdges">
-  <!-- Pixel owl - flying frame 3: wings DOWN -->
+  <!-- Pixel owl - flying frame 3: wings DOWN, snowy white version -->
 
   <!-- Wings DOWN -->
-  <rect x="5" y="5" width="2" height="2" fill="#C4A882"/>
-  <rect x="17" y="5" width="2" height="2" fill="#C4A882"/>
-  <rect x="4" y="7" width="2" height="2" fill="#A0724E"/>
-  <rect x="18" y="7" width="2" height="2" fill="#A0724E"/>
-  <rect x="3" y="9" width="2" height="2" fill="#8B5E3C"/>
-  <rect x="19" y="9" width="2" height="2" fill="#8B5E3C"/>
-  <rect x="2" y="11" width="2" height="2" fill="#6B4226"/>
-  <rect x="20" y="11" width="2" height="2" fill="#6B4226"/>
+  <rect x="5" y="5" width="2" height="2" fill="#fff"/>
+  <rect x="17" y="5" width="2" height="2" fill="#fff"/>
+  <rect x="4" y="7" width="2" height="2" fill="#f0f0f0"/>
+  <rect x="18" y="7" width="2" height="2" fill="#f0f0f0"/>
+  <rect x="3" y="9" width="2" height="2" fill="#e8e8e8"/>
+  <rect x="19" y="9" width="2" height="2" fill="#e8e8e8"/>
+  <rect x="2" y="11" width="2" height="2" fill="#ddd"/>
+  <rect x="20" y="11" width="2" height="2" fill="#ddd"/>
   <!-- Wing barring -->
-  <rect x="3" y="10" width="1" height="1" fill="#5C3A1E"/>
-  <rect x="20" y="10" width="1" height="1" fill="#5C3A1E"/>
+  <rect x="3" y="10" width="1" height="1" fill="#ccc"/>
+  <rect x="20" y="10" width="1" height="1" fill="#ccc"/>
 
   <!-- Ear tufts -->
-  <rect x="8" y="2" width="1" height="1" fill="#6B4226"/>
-  <rect x="15" y="2" width="1" height="1" fill="#6B4226"/>
+  <rect x="8" y="2" width="1" height="1" fill="#ddd"/>
+  <rect x="15" y="2" width="1" height="1" fill="#ddd"/>
 
   <!-- Head -->
-  <rect x="9" y="3" width="6" height="1" fill="#8B5E3C"/>
-  <rect x="8" y="4" width="8" height="1" fill="#A0724E"/>
-  <rect x="8" y="5" width="8" height="1" fill="#C4A882"/>
+  <rect x="9" y="3" width="6" height="1" fill="#e8e8e8"/>
+  <rect x="8" y="4" width="8" height="1" fill="#f0f0f0"/>
+  <rect x="8" y="5" width="8" height="1" fill="#fff"/>
 
   <!-- Facial disc -->
-  <rect x="9" y="5" width="2" height="1" fill="#F0E6D3"/>
-  <rect x="13" y="5" width="2" height="1" fill="#F0E6D3"/>
+  <rect x="9" y="5" width="2" height="1" fill="#f8f8f8"/>
+  <rect x="13" y="5" width="2" height="1" fill="#f8f8f8"/>
 
   <!-- Big amber eyes -->
   <rect x="9" y="5" width="2" height="2" fill="#E8960C"/>
@@ -36,23 +36,23 @@
   <rect x="14" y="5" width="1" height="1" fill="#FFD080"/>
 
   <!-- Beak -->
-  <rect x="11" y="6" width="2" height="1" fill="#5C4A2E"/>
+  <rect x="11" y="6" width="2" height="1" fill="#bbb"/>
 
   <!-- Body -->
-  <rect x="8" y="7" width="8" height="1" fill="#D4BFA0"/>
-  <rect x="9" y="8" width="6" height="1" fill="#E8DCC8"/>
-  <rect x="9" y="9" width="6" height="1" fill="#F0E6D3"/>
-  <rect x="10" y="10" width="4" height="1" fill="#E8DCC8"/>
-  <rect x="10" y="11" width="4" height="1" fill="#D4BFA0"/>
+  <rect x="8" y="7" width="8" height="1" fill="#f8f8f8"/>
+  <rect x="9" y="8" width="6" height="1" fill="#f0f0f0"/>
+  <rect x="9" y="9" width="6" height="1" fill="#f8f8f8"/>
+  <rect x="10" y="10" width="4" height="1" fill="#f0f0f0"/>
+  <rect x="10" y="11" width="4" height="1" fill="#f8f8f8"/>
 
   <!-- Chest streaks -->
-  <rect x="10" y="9" width="1" height="1" fill="#A0724E"/>
-  <rect x="13" y="8" width="1" height="1" fill="#A0724E"/>
+  <rect x="10" y="9" width="1" height="1" fill="#ddd"/>
+  <rect x="13" y="8" width="1" height="1" fill="#ddd"/>
 
   <!-- Tail -->
-  <rect x="11" y="12" width="2" height="1" fill="#8B5E3C"/>
+  <rect x="11" y="12" width="2" height="1" fill="#e8e8e8"/>
 
   <!-- Feet tucked -->
-  <rect x="10" y="12" width="1" height="1" fill="#6B5B3A"/>
-  <rect x="13" y="12" width="1" height="1" fill="#6B5B3A"/>
+  <rect x="10" y="12" width="1" height="1" fill="#bbb"/>
+  <rect x="13" y="12" width="1" height="1" fill="#bbb"/>
 </svg>
